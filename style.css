@@ -1,0 +1,224 @@
+/* global */
+
+.purple {
+  background-color: #6c63ff;
+}
+
+.white {
+  background-color: #f7f7f7;
+}
+
+.black {
+  background-color: #252525;
+}
+
+li {
+  list-style-type: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  position: relative;
+  height: 100vh;
+}
+
+#overlay {
+  background-color: #252525b2;
+  width: 100%;
+  height: 100vh;
+  z-index: 10;
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: none;
+}
+
+/* header */
+
+.header {
+  max-width: 750px;
+  margin: 0 auto 30px;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.title {
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.header-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.search {
+  flex: 0 0 600px;
+  position: relative;
+}
+
+.search input {
+  width: 100%;
+  padding: 8.5px 16px;
+  border: 1px solid #6c63ff;
+  border-radius: 5px;
+  color: #c3c1e5;
+}
+
+.search-icon {
+  position: absolute;
+  right: 16px;
+  top: 8.5px;
+  cursor: pointer;
+}
+
+.search input[type="search"]:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.dropdown-btn {
+  color: #f7f7f7;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.dropdown-content {
+  display: none;
+}
+
+.theme {
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+}
+
+/* content */
+.content {
+  max-width: 750px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.add-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+}
+
+/* modal */
+
+.add-note-modal {
+  width: 500px;
+  height: 290px;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  z-index: 15;
+  border-radius: 18px;
+  padding: 18px 30px;
+  display: none;
+}
+
+.modal-title {
+  margin-bottom: 25px;
+}
+
+.add-note-modal input {
+  width: calc(100% - 32px);
+  padding: 11px 16px;
+  border: 1px solid #6c63ff;
+  border-radius: 5px;
+  color: #c3c1e5;
+}
+
+.add-note-modal input[type="search"]:focus {
+  outline: none;
+  border-color: #6c63ff;
+}
+
+.modal-footer {
+  position: absolute;
+  bottom: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(100% - 60px);
+}
+
+.modal-footer button {
+  padding: 10px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: #fff;
+  border: 1px solid #6c63ff;
+  color: #6c63ff;
+  font-weight: 500;
+}
+
+.apply-btn {
+  border: 1px solid #6c63ff;
+  color: #fff;
+  font-weight: 500;
+}
+
+.empty {
+  text-align: center;
+}
+
+.empty-title {
+  font-size: 20px;
+  font-weight: 400;
+}
+
+.todo-list li {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.todo-list li::before {
+  content: "";
+  display: block;
+  width: 26px;
+  height: 26px;
+  border: solid 1px #6c63ff;
+  border-radius: 2px;
+  margin-right: 17px;
+}
+
+.todo-list .actions {
+  justify-self: flex-end;
+}

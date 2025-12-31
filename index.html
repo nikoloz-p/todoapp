@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kumbh+Sans:wght,YOPQ@100..900,300&family=Overpass:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Notes</title>
+</head>
+<body>
+    <div id="overlay"></div>
+    <div class="add-note-modal" id="add-note-modal">
+        <h2 class="modal-title">
+            NEW NOTE        
+        </h2>
+        <input type="text" name="note" id="add-input" placeholder="input your note...">
+        <div class="modal-footer">
+            <button class="cancel-btn" id="cancel-btn">
+                CANCEL
+            </button>
+            <button class="apply-btn purple" id="apply-btn">
+                APPLY
+            </button>
+        </div>
+    </div>
+    <header class="header">
+        <h1 class="title">
+            TODO LIST
+        </h1>
+        <div class="header-footer">
+            <div class="search">
+                <input type="search" name="search" id="search" placeholder="Search note..">
+                <span class="search-icon">
+                    <img src="assets/search-icon.svg" alt="search">
+                </span>
+            </div>
+            <div class="dropdown">
+                <button class="dropdown-btn purple"><span class="dropdown-btn-text">ALL</span> <img src="assets/chevron-top.svg" alt="dropdown"></button>
+                <div class="dropdown-content">
+                    <a href="#">All</a>
+                    <a href="#">Complete</a>
+                    <a href="#">Incomplete</a>
+                </div>
+            </div>
+            <button class="theme purple">
+                <img src="assets/moon-dark.svg" alt="dark">
+            </button>
+        </div>
+    </header>
+    <main class="content" id="content">
+        <div class="empty" id="empty">
+            <img src="assets/empty-img.svg" alt="empty">
+            <h3 class="empty-title">Empty..</h3>
+        </div>
+        <ul id="todo-list" class="todo-list">
+        </ul>
+        <button class="add-btn purple" id="add-btn">
+            <img src="assets/add-btn.svg" alt="add">
+        </button>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>  
