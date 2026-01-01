@@ -37,29 +37,33 @@
                 </span>
             </div>
             <div class="dropdown">
-                <button class="dropdown-btn purple"><span class="dropdown-btn-text">ALL</span> <img src="assets/chevron-top.svg" alt="dropdown"></button>
-                <div class="dropdown-content">
+                <button class="dropdown-btn purple" id="dropdown-btn"><span class="dropdown-btn-text">ALL</span> <img src="assets/chevron-top.svg" alt="dropdown"></button>
+                <div class="dropdown-content" id="dropdown-content">
                     <a href="#">All</a>
                     <a href="#">Complete</a>
                     <a href="#">Incomplete</a>
                 </div>
             </div>
-            <button class="theme purple">
-                <img src="assets/moon-dark.svg" alt="dark">
+            <button class="theme purple" id="theme-btn">
+                <img src="assets/moon-dark.svg" alt="dark" class="icon-light">
+                <img src="assets/theme-sun.svg" alt="sun" class="icon-dark">
             </button>
         </div>
     </header>
     <main class="content" id="content">
         <div class="empty" id="empty">
-            <img src="assets/empty-img.svg" alt="empty">
+            <img src="assets/empty-img.svg" alt="empty" class="empty-light">
+            <img src="assets/empty-img-dark.svg" alt="empty" class="empty-dark">
             <h3 class="empty-title">Empty..</h3>
         </div>
         <ul id="todo-list" class="todo-list">
         </ul>
+    </main>
+    <footer class="footer">
         <button class="add-btn purple" id="add-btn">
             <img src="assets/add-btn.svg" alt="add">
         </button>
-    </main>
+    </footer>
     <script src="script.js"></script>
 </body>
 </html>  
